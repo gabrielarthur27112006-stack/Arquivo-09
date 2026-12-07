@@ -1,0 +1,28 @@
+{
+  "continuacoes": {
+    "Financial scandals": {
+      "cmcontinue": "page|2a40050e422a303a442a042c2a443e044e2e2a44302a40011a01dcc4dcc0dc0f|67965219",
+      "continue": "-||"
+    },
+    "Political scandals": {
+      "cmcontinue": "page|2a4e382c5a06043c2a42324e03063c2a42324e042a4e382c5a011c01dcc0dcc1dcc1dc08|51622294",
+      "continue": "-||"
+    },
+    "Cyberattacks": {
+      "cmcontinue": "page|0f53ad042e2a483a502a04302a502a042c4c322a2e38011801c4dc15|81583584",
+      "continue": "-||"
+    },
+    "Wrongful convictions": {
+      "cmcontinue": "page|32584644324c2a503a4644010f01dc0e|6089875",
+      "continue": "-||"
+    }
+  },
+  "concluidas": [
+    "Unsolved murders",
+    "Missing person cases",
+    "Espionage scandals",
+    "Art theft",
+    "Maritime mysteries",
+    "Corruption scandals"
+  ]
+}
