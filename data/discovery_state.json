@@ -1,19 +1,23 @@
 {
   "continuacoes": {
     "Financial scandals": {
-      "cmcontinue": "page|2a40050e422a303a442a042c2a443e044e2e2a44302a40011a01dcc4dcc0dc0f|67965219",
+      "cmcontinue": "page|2c3a3e2a44324c04402a44300430322a40044e2e2a42011a01dcbfdcc2dcc2dc07|83247165",
       "continue": "-||"
     },
     "Political scandals": {
-      "cmcontinue": "page|2a4e382c5a06043c2a42324e03063c2a42324e042a4e382c5a011c01dcc0dcc1dcc1dc08|51622294",
+      "cmcontinue": "page|3638464e5004484c463c322e50011101dc10|81103468",
       "continue": "-||"
     },
     "Cyberattacks": {
-      "cmcontinue": "page|0f53ad042e2a483a502a04302a502a042c4c322a2e38011801c4dc15|81583584",
+      "cmcontinue": "page|2a442e483a04382a2e3e06040f53b003060f53b0042a442e483a04382a2e3e011e01dcdcdcdcdcbbdcdcdcdcdc09|84317664",
       "continue": "-||"
     },
     "Wrongful convictions": {
-      "cmcontinue": "page|32584644324c2a503a4644010f01dc0e|6089875",
+      "cmcontinue": "page|42464644325a0604503846422a4e043c080306503846422a4e0442464644325a012301dcbfdcc0dcc4dcc0dc09|837748",
+      "continue": "-||"
+    },
+    "Aviation accidents and incidents": {
+      "cmcontinue": "page|3242324c3632442e5a04402a44303a4436011501dc14|1914622",
       "continue": "-||"
     }
   },
@@ -23,6 +27,7 @@
     "Espionage scandals",
     "Art theft",
     "Maritime mysteries",
-    "Corruption scandals"
+    "Corruption scandals",
+    "Historical mysteries"
   ]
 }
