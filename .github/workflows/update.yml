@@ -1,3 +1,4 @@
+
 name: Atualizacao Arquivo 09
 
 on:
@@ -8,11 +9,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: arquivo09-update
+  cancel-in-progress: false
+
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
+
       - name: Baixar repositorio
         uses: actions/checkout@v4
 
@@ -24,8 +31,26 @@ jobs:
       - name: Buscar novos registros
         run: python automation/update_cases.py
 
+      - name: Buscar fotografias reais
+        run: python automation/collect_media.py
+
+      - name: Validar arquivos JSON
+        run: |
+          python -m json.tool data/pending.json > /dev/null
+          python -m json.tool data/media.json > /dev/null
+
       - name: Salvar atualizacoes
         run: |
+          git config user.name "Arquivo09 Bot"
+          git config user.email "arquivo09@users.noreply.github.com"
+
+          git add data/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizacao de casos e fotografias"
+            git push
+          fi
+
           git config user.name "Arquivo09 Bot"
           git config user.email "arquivo09@users.noreply.github.com"
           git add data/
