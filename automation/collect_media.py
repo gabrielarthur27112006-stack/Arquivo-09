@@ -2,9 +2,9 @@
 import json
 import urllib.request
 import urllib.parse
-import html
-import re
 import time
+import re
+import html
 
 from pathlib import Path
 from datetime import datetime, timezone
@@ -15,34 +15,47 @@ DATA = BASE / "data"
 DATA.mkdir(exist_ok=True)
 
 ARQUIVO = DATA / "media.json"
-PENDENTES = DATA / "pending.json"
-
-API = "https://commons.wikimedia.org/w/api.php"
 
 TEMAS = [
     "Jeffrey Epstein",
     "Ghislaine Maxwell",
     "Watergate scandal",
-    "Madeleine McCann",
+    "D. B. Cooper",
     "Mary Celeste",
+    "Madeleine McCann",
     "Amelia Earhart",
     "Malaysia Airlines Flight 370",
     "Bernard Madoff",
     "Enron",
-    "Theranos",
+    "Elizabeth Holmes",
     "Wirecard",
     "Panama Papers",
     "Pandora Papers",
     "Paradise Papers",
     "Operacao Lava Jato",
     "Mensalao",
+    "Isabella Nardoni",
+    "Eliza Samudio",
+    "Escola Base",
+    "Irmaos Naves",
+    "Caso Evandro",
+    "Celso Daniel",
     "Marielle Franco",
+    "Richthofen",
+    "Henry Borel",
     "Alfred Dreyfus",
     "Amanda Knox",
-    "Charles Lindbergh",
-    "Alcatraz prison",
+    "Lindbergh kidnapping",
+    "Jack the Ripper",
+    "Zodiac Killer",
+    "Elizabeth Short",
+    "Dyatlov Pass",
+    "Somerton Man",
+    "Central Park Five",
+    "Alcatraz",
     "Isabella Stewart Gardner Museum",
-    "Mona Lisa",
+    "Mona Lisa theft",
+    "Great Train Robbery 1963",
     "Cambridge Analytica",
     "WannaCry",
     "SolarWinds",
@@ -56,26 +69,12 @@ TEMAS = [
     "Robert Hanssen"
 ]
 
-def ler_json(caminho):
-    if caminho.exists():
-        dados = json.loads(
-            caminho.read_text(encoding="utf-8")
-        )
-        if isinstance(dados, list):
-            return dados
+def limpar(texto):
+    return html.unescape(
+        re.sub(r"<[^>]+>", "", str(texto))
+    ).strip()
 
-    return []
-
-def limpar_texto(texto):
-    texto = re.sub(r"<[^>]+>", "", str(texto))
-    return html.unescape(texto).strip()
-
-def metadado(meta, campo):
-    return limpar_texto(
-        meta.get(campo, {}).get("value", "")
-    )
-
-def buscar_imagens(tema):
+def pesquisar(tema):
 
     parametros = urllib.parse.urlencode({
         "action": "query",
@@ -84,134 +83,129 @@ def buscar_imagens(tema):
         "gsrnamespace": 6,
         "gsrlimit": 5,
         "prop": "imageinfo",
-        "iiprop": "url|mime|extmetadata",
-        "iiurlwidth": 800,
+        "iiprop": "url|extmetadata|mime",
+        "iiurlwidth": 900,
         "format": "json"
     })
 
-    requisicao = urllib.request.Request(
-        API + "?" + parametros,
+    url = (
+        "https://commons.wikimedia.org/w/api.php?"
+        + parametros
+    )
+
+    req = urllib.request.Request(
+        url,
         headers={
-            "User-Agent":
-            "Arquivo09Research/1.0 (educational archive)"
+            "User-Agent": "Arquivo09Research/1.0"
         }
     )
 
     with urllib.request.urlopen(
-        requisicao, timeout=30
+        req, timeout=40
     ) as resposta:
         dados = json.load(resposta)
 
-    paginas = dados.get(
+    return dados.get(
         "query", {}
-    ).get("pages", {})
+    ).get("pages", {}).values()
 
-    imagens = []
+if ARQUIVO.exists():
+    registros = json.loads(
+        ARQUIVO.read_text(encoding="utf-8")
+    )
+else:
+    registros = []
 
-    for pagina in paginas.values():
+ids = {item["id"] for item in registros}
 
-        informacoes = pagina.get("imageinfo", [])
-
-        if not informacoes:
-            continue
-
-        info = informacoes[0]
-
-        if info.get("mime") not in [
-            "image/jpeg",
-            "image/png",
-            "image/webp"
-        ]:
-            continue
-
-        meta = info.get("extmetadata", {})
-
-        licenca = metadado(
-            meta, "LicenseShortName"
-        )
-
-        if not licenca:
-            continue
-
-        imagens.append({
-            "id": "commons-" + str(pagina["pageid"]),
-            "topic": tema,
-            "title": pagina.get("title", ""),
-            "type": "image",
-            "image": info.get(
-                "thumburl", info.get("url", "")
-            ),
-            "original": info.get("url", ""),
-            "source": info.get("descriptionurl", ""),
-            "author": metadado(meta, "Artist"),
-            "credit": metadado(meta, "Credit"),
-            "license": licenca,
-            "license_url": metadado(
-                meta, "LicenseUrl"
-            ),
-            "description": metadado(
-                meta, "ImageDescription"
-            ),
-            "date": metadado(
-                meta, "DateTimeOriginal"
-            ),
-            "reviewed": False,
-            "status": "pending",
-            "collected_at": datetime.now(
-                timezone.utc
-            ).isoformat()
-        })
-
-    return imagens
-
-registros = ler_json(ARQUIVO)
-
-ids = {
-    (item["id"], item["topic"])
-    for item in registros
-}
-
-for item in ler_json(PENDENTES):
-    tema = item.get("topic")
-
-    if tema and tema not in TEMAS:
-        TEMAS.append(tema)
-
-adicionadas = 0
-erros = 0
+adicionados = 0
+buscas_ok = 0
 
 for tema in TEMAS:
 
-    print("Buscando fotografias:", tema)
+    print("Buscando imagens:", tema)
 
     try:
 
-        imagens = buscar_imagens(tema)
+        resultados = pesquisar(tema)
+        buscas_ok += 1
 
-        for imagem in imagens:
+        for pagina in resultados:
 
-            chave = (
-                imagem["id"],
-                imagem["topic"]
-            )
+            imagens = pagina.get("imageinfo", [])
 
-            if chave in ids:
+            if not imagens:
                 continue
 
-            registros.append(imagem)
-            ids.add(chave)
-            adicionadas += 1
+            imagem = imagens[0]
+
+            if imagem.get("mime") not in [
+                "image/jpeg",
+                "image/png",
+                "image/webp"
+            ]:
+                continue
+
+            meta = imagem.get("extmetadata", {})
+
+            def campo(nome):
+                return limpar(
+                    meta.get(nome, {}).get("value", "")
+                )
+
+            licenca = campo("LicenseShortName")
+            autor = campo("Artist")
+
+            if not licenca or not autor:
+                continue
+
+            id_imagem = (
+                str(pagina["pageid"]) + ":" + tema
+            )
+
+            if id_imagem in ids:
+                continue
+
+            registros.append({
+                "id": id_imagem,
+                "topic": tema,
+                "type": "image",
+                "title": pagina["title"],
+                "url": imagem.get("url", ""),
+                "thumbnail": imagem.get(
+                    "thumburl", imagem.get("url", "")
+                ),
+                "source": imagem.get(
+                    "descriptionurl", ""
+                ),
+                "author": autor,
+                "license": licenca,
+                "license_url": campo("LicenseUrl"),
+                "description": campo("ImageDescription"),
+                "date": campo("DateTimeOriginal"),
+                "reviewed": False,
+                "status": "pending",
+                "collected_at": datetime.now(
+                    timezone.utc
+                ).isoformat()
+            })
+
+            ids.add(id_imagem)
+            adicionados += 1
 
     except Exception as erro:
-
-        erros += 1
         print("Erro:", tema, erro)
 
-    time.sleep(2)
+    time.sleep(1)
 
-temporario = ARQUIVO.with_suffix(".tmp")
+if buscas_ok == 0:
+    raise RuntimeError(
+        "Nenhuma busca foi concluida."
+    )
 
-temporario.write_text(
+TEMP = ARQUIVO.with_suffix(".tmp")
+
+TEMP.write_text(
     json.dumps(
         registros,
         ensure_ascii=False,
@@ -220,14 +214,11 @@ temporario.write_text(
     encoding="utf-8"
 )
 
-temporario.replace(ARQUIVO)
+TEMP.replace(ARQUIVO)
 
-print("==============================")
-print("COLETA DE FOTOGRAFIAS FINALIZADA")
-print("Novos registros:", adicionadas)
+print("==========================")
+print("COLETA FINALIZADA")
+print("Buscas concluidas:", buscas_ok)
+print("Novas imagens:", adicionados)
 print("Total de registros:", len(registros))
-print("Buscas com erro:", erros)
-print("==============================")
-
-if erros == len(TEMAS):
-    raise SystemExit("Todas as buscas falharam.")
+print("==========================")
