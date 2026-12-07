@@ -1,130 +1,145 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>StarMatch — Qual Artista & Música Combinam com Você?</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acervo internacional de casos reais e investigações históricas.">
+    <title>ARQUIVO 09 | Acervo Investigativo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="luz-fundo luz-1"></div>
-  <div class="luz-fundo luz-2"></div>
 
-  <main class="container">
-    <!-- TELA 1: INÍCIO -->
-    <section id="tela-inicio" class="cartao tela ativa">
-      <span class="etiqueta">✨ 20 Perguntas • Fotos Reais • +65 Estrelas</span>
-      <h1>Qual Artista e Qual Música São a Sua Cara?</h1>
-      <p class="subtitulo">
-        Responda 20 perguntas sobre sua personalidade, estilo e vibe para descobrir sua alma gêmea no mundo da música e do cinema — incluindo Michael Jackson, membros do BTS e ícones mundiais.
-      </p>
+<header class="header">
+    <a href="#" class="logo">ARQUIVO<span>09</span></a>
 
-      <div class="modos-grid">
-        <button class="btn-modo destaque" data-modo="completo">
-          <span class="icone">🔥</span>
-          <div>
-            <strong>Modo Completo (Artista + Música)</strong>
-            <small>Descubra seu artista gêmeo e sua trilha sonora</small>
-          </div>
-        </button>
+    <nav>
+        <button data-page="inicio" class="nav-btn active">Início</button>
+        <button data-page="casos" class="nav-btn">Investigações</button>
+        <button data-page="favoritos" class="nav-btn">Favoritos</button>
+        <button data-page="sobre" class="nav-btn">Sobre</button>
+    </nav>
 
-        <button class="btn-modo" data-modo="artista">
-          <span class="icone">🎤</span>
-          <div>
-            <strong>Apenas Cantor ou Ator</strong>
-            <small>Foco total na celebridade parecida com você</small>
-          </div>
-        </button>
+    <div class="online">
+        <span class="online-dot"></span>
+        ACERVO DIGITAL
+    </div>
+</header>
 
-        <button class="btn-modo" data-modo="musica">
-          <span class="icone">🎧</span>
-          <div>
-            <strong>Apenas Música</strong>
-            <small>Descubra qual hit define a sua história</small>
-          </div>
-        </button>
-      </div>
+<main>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">DOSSIÊ INTERNACIONAL • ARQUIVO PÚBLICO</div>
+
+            <h1>HISTÓRIAS REAIS.<br>
+                <span>FATOS DOCUMENTADOS.</span>
+            </h1>
+
+            <p>
+                Explore investigações, acontecimentos históricos,
+                desaparecimentos, fraudes e mistérios que marcaram o mundo.
+            </p>
+
+            <button id="explorar" class="primary-btn">
+                EXPLORAR INVESTIGAÇÕES →
+            </button>
+        </div>
+
+        <div class="hero-decoration" aria-hidden="true">09</div>
     </section>
 
-    <!-- TELA 2: PERGUNTAS -->
-    <section id="tela-quiz" class="cartao tela">
-      <div class="topo-quiz">
-        <button id="btn-voltar" class="btn-secundario" type="button">← Voltar</button>
-        <span id="contador-pergunta" class="contador">Pergunta 1 de 20</span>
-      </div>
+    <section class="stats">
+        <article>
+            <strong id="totalCasos">0</strong>
+            <span>CASOS NO ACERVO</span>
+        </article>
 
-      <div class="barra-fundo">
-        <div id="barra-progresso" class="barra-preenchimento"></div>
-      </div>
+        <article>
+            <strong id="totalPaises">0</strong>
+            <span>PAÍSES E REGIÕES</span>
+        </article>
 
-      <span id="categoria-pergunta" class="categoria-badge">Personalidade</span>
-      <h2 id="texto-pergunta">Carregando pergunta...</h2>
+        <article>
+            <strong id="totalCategorias">0</strong>
+            <span>CATEGORIAS</span>
+        </article>
 
-      <div id="lista-opcoes" class="opcoes-lista"></div>
+        <article>
+            <strong id="totalFavoritos">0</strong>
+            <span>CASOS FAVORITOS</span>
+        </article>
     </section>
 
-    <!-- TELA 3: RESULTADO -->
-    <section id="tela-resultado" class="cartao tela">
-      <span class="etiqueta">🏆 Resultado Oficial</span>
+    <section id="arquivo" class="archive">
+        <div class="section-heading">
+            <div>
+                <small>BASE DE DADOS</small>
+                <h2 id="tituloSecao">Investigações</h2>
+            </div>
 
-      <!-- Bloco Artista -->
-      <div id="bloco-artista" class="resultado-box">
-        <div class="perfil-header">
-          <div class="foto-moldura">
-            <img id="foto-artista" src="" alt="Foto do artista">
-            <div id="foto-fallback" class="foto-fallback">MJ</div>
-          </div>
-          <div class="perfil-info">
-            <span id="badge-compatibilidade" class="match-pill">97% de compatibilidade</span>
-            <h2 id="nome-artista">Michael Jackson</h2>
-            <p id="cargo-artista" class="cargo">Rei do Pop • Cantor & Dançarino</p>
-          </div>
+            <span id="resultados"></span>
         </div>
-        <p id="bio-artista" class="descricao"></p>
-        <blockquote id="frase-artista" class="citacao"></blockquote>
 
-        <div class="ranking-box">
-          <h3>Outros famosos parecidos com você:</h3>
-          <div id="ranking-artistas" class="ranking-lista"></div>
+        <div class="filters">
+            <input
+                id="pesquisa"
+                type="search"
+                placeholder="Pesquisar casos, países ou assuntos..."
+                aria-label="Pesquisar casos">
+
+            <select id="categoria" aria-label="Categoria">
+                <option value="">Todas as categorias</option>
+            </select>
+
+            <select id="pais" aria-label="País">
+                <option value="">Todos os países</option>
+            </select>
+
+            <select id="ordenar" aria-label="Ordenação">
+                <option value="padrao">Ordem do acervo</option>
+                <option value="recentes">Mais recentes</option>
+                <option value="antigos">Mais antigos</option>
+                <option value="alfabetica">A–Z</option>
+            </select>
         </div>
-      </div>
 
-      <!-- Bloco Música -->
-      <div id="bloco-musica" class="resultado-box musica-destaque">
-        <div class="musica-header">
-          <span class="disco-icone">💿</span>
-          <div>
-            <span id="match-musica" class="match-pill ciano">96% de sintonia musical</span>
-            <h3 id="titulo-musica">Billie Jean</h3>
-            <p id="autor-musica" class="cargo">Michael Jackson • Pop / Funk</p>
-          </div>
-        </div>
-        <p id="desc-musica" class="descricao"></p>
-        <a id="link-ouvir" href="#" target="_blank" rel="noopener noreferrer" class="btn-ouvir">
-          ▶ Ouvir essa música no YouTube
-        </a>
-
-        <div class="ranking-box">
-          <h3>Outras músicas com a sua energia:</h3>
-          <div id="ranking-musicas" class="ranking-lista"></div>
-        </div>
-      </div>
-
-      <div class="acoes-finais">
-        <button id="btn-compartilhar" class="btn-principal" type="button">
-          📲 Compartilhar Resultado
-        </button>
-        <button id="btn-refazer" class="btn-secundario" type="button">
-          🔄 Fazer o Quiz Novamente
-        </button>
-      </div>
-      <p id="aviso-copia" class="aviso-copia"></p>
+        <div id="listaCasos" class="cases-grid"></div>
     </section>
-  </main>
 
-  <script src="script.js"></script>
+    <section id="sobre" class="about" hidden>
+        <small>TRANSPARÊNCIA EDITORIAL</small>
+        <h2>Sobre o Arquivo 09</h2>
+
+        <p>
+            O Arquivo 09 é um projeto informativo dedicado à
+            organização de acontecimentos reais e investigações
+            de interesse histórico e público.
+        </p>
+
+        <p>
+            Acusações não equivalem a condenações.
+            Hipóteses não equivalem a fatos comprovados.
+            Os resumos iniciais devem ser conferidos com
+            fontes documentais antes da publicação definitiva.
+        </p>
+    </section>
+
+</main>
+
+<dialog id="modalCaso">
+    <button id="fecharModal" class="close-btn"
+        aria-label="Fechar">×</button>
+
+    <div id="conteudoModal"></div>
+</dialog>
+
+<footer>
+    <div class="logo">ARQUIVO<span>09</span></div>
+    <p>Acervo histórico, educacional e documental.</p>
+    <p>© <span id="anoAtual"></span> Arquivo 09</p>
+</footer>
+
 </body>
 </html>
