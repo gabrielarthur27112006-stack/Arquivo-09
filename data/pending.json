@@ -1,1 +1,452 @@
-[]
+[
+  {
+    "id": "wiki-6253522",
+    "title": "Jeffrey Epstein",
+    "topic": "Jeffrey Epstein",
+    "source": "https://en.wikipedia.org/?curid=6253522",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.531215+00:00"
+  },
+  {
+    "id": "wiki-61499571",
+    "title": "Death of Jeffrey Epstein",
+    "topic": "Jeffrey Epstein",
+    "source": "https://en.wikipedia.org/?curid=61499571",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.531237+00:00"
+  },
+  {
+    "id": "wiki-80415168",
+    "title": "Epstein files",
+    "topic": "Jeffrey Epstein",
+    "source": "https://en.wikipedia.org/?curid=80415168",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.531242+00:00"
+  },
+  {
+    "id": "wiki-82317761",
+    "title": "List of people named in the Epstein files",
+    "topic": "Jeffrey Epstein",
+    "source": "https://en.wikipedia.org/?curid=82317761",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.531245+00:00"
+  },
+  {
+    "id": "wiki-82113328",
+    "title": "Connections of Jeffrey Epstein",
+    "topic": "Jeffrey Epstein",
+    "source": "https://en.wikipedia.org/?curid=82113328",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.531248+00:00"
+  },
+  {
+    "id": "wiki-32018562",
+    "title": "Ghislaine Maxwell",
+    "topic": "Ghislaine Maxwell",
+    "source": "https://en.wikipedia.org/?curid=32018562",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.833716+00:00"
+  },
+  {
+    "id": "wiki-36393059",
+    "title": "Federal Prison Camp, Bryan",
+    "topic": "Ghislaine Maxwell",
+    "source": "https://en.wikipedia.org/?curid=36393059",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.833733+00:00"
+  },
+  {
+    "id": "wiki-82753414",
+    "title": "Photograph of Prince Andrew, Virginia Giuffre and Ghislaine Maxwell",
+    "topic": "Ghislaine Maxwell",
+    "source": "https://en.wikipedia.org/?curid=82753414",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.833737+00:00"
+  },
+  {
+    "id": "wiki-82388946",
+    "title": "Personal life of Jeffrey Epstein",
+    "topic": "Ghislaine Maxwell",
+    "source": "https://en.wikipedia.org/?curid=82388946",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.833741+00:00"
+  },
+  {
+    "id": "wiki-5409978",
+    "title": "Robert Maxwell",
+    "topic": "Ghislaine Maxwell",
+    "source": "https://en.wikipedia.org/?curid=5409978",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:06.833744+00:00"
+  },
+  {
+    "id": "wiki-52382",
+    "title": "Watergate scandal",
+    "topic": "Watergate scandal",
+    "source": "https://en.wikipedia.org/?curid=52382",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.097101+00:00"
+  },
+  {
+    "id": "wiki-2090607",
+    "title": "Timeline of the Watergate scandal",
+    "topic": "Watergate scandal",
+    "source": "https://en.wikipedia.org/?curid=2090607",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.097117+00:00"
+  },
+  {
+    "id": "wiki-5413448",
+    "title": "Watergate Babies",
+    "topic": "Watergate scandal",
+    "source": "https://en.wikipedia.org/?curid=5413448",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.097121+00:00"
+  },
+  {
+    "id": "wiki-461561",
+    "title": "Deep Throat (Watergate)",
+    "topic": "Watergate scandal",
+    "source": "https://en.wikipedia.org/?curid=461561",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.097124+00:00"
+  },
+  {
+    "id": "wiki-625197",
+    "title": "Watergate complex",
+    "topic": "Watergate scandal",
+    "source": "https://en.wikipedia.org/?curid=625197",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.097126+00:00"
+  },
+  {
+    "id": "wiki-11069849",
+    "title": "Disappearance of Madeleine McCann",
+    "topic": "Madeleine McCann",
+    "source": "https://en.wikipedia.org/?curid=11069849",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.418201+00:00"
+  },
+  {
+    "id": "wiki-17623595",
+    "title": "Reported sightings of Madeleine McCann",
+    "topic": "Madeleine McCann",
+    "source": "https://en.wikipedia.org/?curid=17623595",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.418223+00:00"
+  },
+  {
+    "id": "wiki-11650207",
+    "title": "Reactions to the disappearance of Madeleine McCann",
+    "topic": "Madeleine McCann",
+    "source": "https://en.wikipedia.org/?curid=11650207",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.418230+00:00"
+  },
+  {
+    "id": "wiki-61389493",
+    "title": "The Disappearance of Madeleine McCann",
+    "topic": "Madeleine McCann",
+    "source": "https://en.wikipedia.org/?curid=61389493",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.418236+00:00"
+  },
+  {
+    "id": "wiki-83788300",
+    "title": "Sean McCann (swimmer)",
+    "topic": "Madeleine McCann",
+    "source": "https://en.wikipedia.org/?curid=83788300",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.418242+00:00"
+  },
+  {
+    "id": "wiki-42142305",
+    "title": "Malaysia Airlines Flight 370",
+    "topic": "Malaysia Airlines Flight 370",
+    "source": "https://en.wikipedia.org/?curid=42142305",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.805284+00:00"
+  },
+  {
+    "id": "wiki-44241563",
+    "title": "Search for Malaysia Airlines Flight 370",
+    "topic": "Malaysia Airlines Flight 370",
+    "source": "https://en.wikipedia.org/?curid=44241563",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.805301+00:00"
+  },
+  {
+    "id": "wiki-42299382",
+    "title": "Malaysia Airlines Flight 370 disappearance theories",
+    "topic": "Malaysia Airlines Flight 370",
+    "source": "https://en.wikipedia.org/?curid=42299382",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.805305+00:00"
+  },
+  {
+    "id": "wiki-44633017",
+    "title": "Timeline of Malaysia Airlines Flight 370",
+    "topic": "Malaysia Airlines Flight 370",
+    "source": "https://en.wikipedia.org/?curid=44633017",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.805308+00:00"
+  },
+  {
+    "id": "wiki-44606502",
+    "title": "Malaysia Airlines Flight 370 satellite communications",
+    "topic": "Malaysia Airlines Flight 370",
+    "source": "https://en.wikipedia.org/?curid=44606502",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:07.805310+00:00"
+  },
+  {
+    "id": "wiki-50034356",
+    "title": "Panama Papers",
+    "topic": "Panama Papers",
+    "source": "https://en.wikipedia.org/?curid=50034356",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.108438+00:00"
+  },
+  {
+    "id": "wiki-61773628",
+    "title": "Panama Papers and Europe",
+    "topic": "Panama Papers",
+    "source": "https://en.wikipedia.org/?curid=61773628",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.108456+00:00"
+  },
+  {
+    "id": "wiki-50037005",
+    "title": "List of people named in the Panama Papers",
+    "topic": "Panama Papers",
+    "source": "https://en.wikipedia.org/?curid=50037005",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.108461+00:00"
+  },
+  {
+    "id": "wiki-53748198",
+    "title": "Panama Papers case",
+    "topic": "Panama Papers",
+    "source": "https://en.wikipedia.org/?curid=53748198",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.108464+00:00"
+  },
+  {
+    "id": "wiki-68870310",
+    "title": "Pandora Papers",
+    "topic": "Panama Papers",
+    "source": "https://en.wikipedia.org/?curid=68870310",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.108468+00:00"
+  },
+  {
+    "id": "wiki-11954274",
+    "title": "Enron scandal",
+    "topic": "Enron scandal",
+    "source": "https://en.wikipedia.org/?curid=11954274",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.423670+00:00"
+  },
+  {
+    "id": "wiki-10166",
+    "title": "Enron",
+    "topic": "Enron scandal",
+    "source": "https://en.wikipedia.org/?curid=10166",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.423686+00:00"
+  },
+  {
+    "id": "wiki-1959464",
+    "title": "Enron: The Smartest Guys in the Room",
+    "topic": "Enron scandal",
+    "source": "https://en.wikipedia.org/?curid=1959464",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.423689+00:00"
+  },
+  {
+    "id": "wiki-38797",
+    "title": "Arthur Andersen",
+    "topic": "Enron scandal",
+    "source": "https://en.wikipedia.org/?curid=38797",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.423692+00:00"
+  },
+  {
+    "id": "wiki-24759917",
+    "title": "Enron (play)",
+    "topic": "Enron scandal",
+    "source": "https://en.wikipedia.org/?curid=24759917",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.423694+00:00"
+  },
+  {
+    "id": "wiki-20650188",
+    "title": "Bernie Madoff",
+    "topic": "Bernard Madoff",
+    "source": "https://en.wikipedia.org/?curid=20650188",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.706502+00:00"
+  },
+  {
+    "id": "wiki-21940799",
+    "title": "Madoff investment scandal",
+    "topic": "Bernard Madoff",
+    "source": "https://en.wikipedia.org/?curid=21940799",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.706520+00:00"
+  },
+  {
+    "id": "wiki-20752086",
+    "title": "Ruth Madoff",
+    "topic": "Bernard Madoff",
+    "source": "https://en.wikipedia.org/?curid=20752086",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.706524+00:00"
+  },
+  {
+    "id": "wiki-20752083",
+    "title": "Mark Madoff",
+    "topic": "Bernard Madoff",
+    "source": "https://en.wikipedia.org/?curid=20752083",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.706527+00:00"
+  },
+  {
+    "id": "wiki-20752077",
+    "title": "Andrew Madoff",
+    "topic": "Bernard Madoff",
+    "source": "https://en.wikipedia.org/?curid=20752077",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.706530+00:00"
+  },
+  {
+    "id": "wiki-64387791",
+    "title": "Wirecard scandal",
+    "topic": "Wirecard scandal",
+    "source": "https://en.wikipedia.org/?curid=64387791",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.979719+00:00"
+  },
+  {
+    "id": "wiki-10813199",
+    "title": "Wirecard",
+    "topic": "Wirecard scandal",
+    "source": "https://en.wikipedia.org/?curid=10813199",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.979735+00:00"
+  },
+  {
+    "id": "wiki-64520099",
+    "title": "Jan Marsalek",
+    "topic": "Wirecard scandal",
+    "source": "https://en.wikipedia.org/?curid=64520099",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.979739+00:00"
+  },
+  {
+    "id": "wiki-73194837",
+    "title": "Dan McCrum",
+    "topic": "Wirecard scandal",
+    "source": "https://en.wikipedia.org/?curid=73194837",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.979742+00:00"
+  },
+  {
+    "id": "wiki-1881788",
+    "title": "MDAX",
+    "topic": "Wirecard scandal",
+    "source": "https://en.wikipedia.org/?curid=1881788",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:08.979745+00:00"
+  },
+  {
+    "id": "wiki-49376493",
+    "title": "Cambridge Analytica",
+    "topic": "Cambridge Analytica",
+    "source": "https://en.wikipedia.org/?curid=49376493",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:09.269605+00:00"
+  },
+  {
+    "id": "wiki-56943758",
+    "title": "Facebook–Cambridge Analytica data scandal",
+    "topic": "Cambridge Analytica",
+    "source": "https://en.wikipedia.org/?curid=56943758",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:09.269624+00:00"
+  },
+  {
+    "id": "wiki-200563",
+    "title": "Paul Bettany",
+    "topic": "Cambridge Analytica",
+    "source": "https://en.wikipedia.org/?curid=200563",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:09.269629+00:00"
+  },
+  {
+    "id": "wiki-49376285",
+    "title": "SCL Group",
+    "topic": "Cambridge Analytica",
+    "source": "https://en.wikipedia.org/?curid=49376285",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:09.269632+00:00"
+  },
+  {
+    "id": "wiki-52257613",
+    "title": "Rebekah Mercer",
+    "topic": "Cambridge Analytica",
+    "source": "https://en.wikipedia.org/?curid=52257613",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-07T17:38:09.269635+00:00"
+  }
+]
