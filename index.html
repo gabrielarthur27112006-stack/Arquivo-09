@@ -3,22 +3,46 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Acervo internacional de casos reais e investigações históricas.">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Acervo internacional de casos reais e investigações históricas.">
+
     <title>ARQUIVO 09 | Acervo Investigativo</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+
     <script src="script.js" defer></script>
+    <script src="media.js" defer></script>
 </head>
+
 <body>
 
 <header class="header">
     <a href="#" class="logo">ARQUIVO<span>09</span></a>
 
     <nav>
-        <button data-page="inicio" class="nav-btn active">Início</button>
-        <button data-page="casos" class="nav-btn">Investigações</button>
-        <button data-page="favoritos" class="nav-btn">Favoritos</button>
-        <button data-page="sobre" class="nav-btn">Sobre</button>
+        <button data-page="inicio" class="nav-btn active">
+            Início
+        </button>
+
+        <button data-page="casos" class="nav-btn">
+            Investigações
+        </button>
+
+        <button id="abrirGaleria" class="nav-btn">
+            Evidências
+        </button>
+
+        <button data-page="favoritos" class="nav-btn">
+            Favoritos
+        </button>
+
+        <button data-page="sobre" class="nav-btn">
+            Sobre
+        </button>
     </nav>
 
     <div class="online">
@@ -31,9 +55,13 @@
 
     <section id="hero" class="hero">
         <div class="hero-content">
-            <div class="eyebrow">DOSSIÊ INTERNACIONAL • ARQUIVO PÚBLICO</div>
 
-            <h1>HISTÓRIAS REAIS.<br>
+            <div class="eyebrow">
+                DOSSIÊ INTERNACIONAL • ARQUIVO PÚBLICO
+            </div>
+
+            <h1>
+                HISTÓRIAS REAIS.<br>
                 <span>FATOS DOCUMENTADOS.</span>
             </h1>
 
@@ -45,12 +73,16 @@
             <button id="explorar" class="primary-btn">
                 EXPLORAR INVESTIGAÇÕES →
             </button>
+
         </div>
 
-        <div class="hero-decoration" aria-hidden="true">09</div>
+        <div class="hero-decoration" aria-hidden="true">
+            09
+        </div>
     </section>
 
     <section class="stats">
+
         <article>
             <strong id="totalCasos">0</strong>
             <span>CASOS NO ACERVO</span>
@@ -70,9 +102,11 @@
             <strong id="totalFavoritos">0</strong>
             <span>CASOS FAVORITOS</span>
         </article>
+
     </section>
 
     <section id="arquivo" class="archive">
+
         <div class="section-heading">
             <div>
                 <small>BASE DE DADOS</small>
@@ -83,6 +117,7 @@
         </div>
 
         <div class="filters">
+
             <input
                 id="pesquisa"
                 type="search"
@@ -103,13 +138,86 @@
                 <option value="antigos">Mais antigos</option>
                 <option value="alfabetica">A–Z</option>
             </select>
+
         </div>
 
         <div id="listaCasos" class="cases-grid"></div>
+
     </section>
 
+    <!-- NOVA GALERIA DE EVIDÊNCIAS -->
+
+    <section id="galeriaEvidencias">
+
+        <div class="media-cabecalho">
+
+            <small>ACERVO VISUAL INTERNACIONAL</small>
+
+            <h2>Galeria de evidências</h2>
+
+            <p>
+                Consulte fotografias, documentos e registros
+                históricos coletados de fontes públicas.
+                A inclusão no acervo não comprova, por si só,
+                autenticidade ou relação com um caso.
+            </p>
+
+        </div>
+
+        <div class="media-estatisticas">
+
+            <article>
+                <strong id="mediaTotal">0</strong>
+                <span>REGISTROS DOCUMENTAIS</span>
+            </article>
+
+            <article>
+                <strong id="mediaTotalTemas">0</strong>
+                <span>TEMAS INVESTIGATIVOS</span>
+            </article>
+
+        </div>
+
+        <div class="media-filtros">
+
+            <input
+                id="mediaPesquisa"
+                type="search"
+                placeholder="Pesquisar fotografias e documentos..."
+                aria-label="Pesquisar registros">
+
+            <select id="mediaTema" aria-label="Tema">
+                <option value="">Todos os casos</option>
+            </select>
+
+            <select id="mediaTipo" aria-label="Tipo">
+                <option value="">Todos os materiais</option>
+                <option value="fotografias">Fotografias</option>
+                <option value="documentos">Documentos</option>
+                <option value="audios">Áudios</option>
+                <option value="videos">Vídeos</option>
+            </select>
+
+        </div>
+
+        <p id="mediaContagem" aria-live="polite">
+            Carregando acervo documental...
+        </p>
+
+        <div id="mediaGrid"></div>
+
+        <button id="mediaMais" type="button" hidden>
+            CARREGAR MAIS REGISTROS
+        </button>
+
+    </section>
+
+    <!-- FIM DA GALERIA -->
+
     <section id="sobre" class="about" hidden>
+
         <small>TRANSPARÊNCIA EDITORIAL</small>
+
         <h2>Sobre o Arquivo 09</h2>
 
         <p>
@@ -124,21 +232,53 @@
             Os resumos iniciais devem ser conferidos com
             fontes documentais antes da publicação definitiva.
         </p>
+
     </section>
 
 </main>
 
 <dialog id="modalCaso">
-    <button id="fecharModal" class="close-btn"
-        aria-label="Fechar">×</button>
+
+    <button id="fecharModal"
+            class="close-btn"
+            aria-label="Fechar">
+        ×
+    </button>
 
     <div id="conteudoModal"></div>
+
+</dialog>
+
+<!-- MODAL DA GALERIA -->
+
+<dialog id="mediaModal">
+
+    <button id="mediaFechar"
+            type="button"
+            aria-label="Fechar imagem">
+        ×
+    </button>
+
+    <h2 id="mediaModalTitulo"></h2>
+
+    <img id="mediaModalImagem" alt="">
+
+    <p id="mediaModalDescricao"></p>
+
+    <p id="mediaModalCredito"></p>
+
+    <div id="mediaModalFonte"></div>
+
 </dialog>
 
 <footer>
+
     <div class="logo">ARQUIVO<span>09</span></div>
+
     <p>Acervo histórico, educacional e documental.</p>
+
     <p>© <span id="anoAtual"></span> Arquivo 09</p>
+
 </footer>
 
 </body>
