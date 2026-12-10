@@ -1,15 +1,11 @@
 {
   "continuacoes": {
     "Financial scandals": {
-      "cmcontinue": "page|382a4c5a2a442a04364654324c4442324450042a2e2e465244504e04344c2a5230012501dcbfdc1c|82497824",
-      "continue": "-||"
-    },
-    "Political scandals": {
-      "cmcontinue": "page|4e38524e382a4406042a2c4c2a382a4203062a2c4c2a382a42044e38524e382a44012401dcbedcbfdcbfdc0a|42516294",
+      "cmcontinue": "page|3a4454324e503a362a503a4644044634040f53af042e5c322e3804364654324c4442324450042c3a502e463a44044e2e2a44302a4001251601dcb4dcb6dc12|82611442",
       "continue": "-||"
     },
     "Cyberattacks": {
-      "cmcontinue": "page|3030464e042a50502a2e3e4e042a362a3a444e50044e46525038043e464c322a06040f539f03060f539f043030464e042a50502a2e3e4e042a362a3a444e50044e46525038043e464c322a0125250801dcdcc5dcb5dcc1dcbcdcdcc5dcb5dcc1dc08|23552394",
+      "cmcontinue": "page|362a5a3432422c465a010d01dc0c|80891171",
       "continue": "-||"
     }
   },
@@ -22,6 +18,7 @@
     "Corruption scandals",
     "Historical mysteries",
     "Wrongful convictions",
-    "Aviation accidents and incidents"
+    "Aviation accidents and incidents",
+    "Political scandals"
   ]
 }
