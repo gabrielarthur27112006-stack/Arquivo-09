@@ -11251,5 +11251,67 @@
       }
     ],
     "collected_at": "2026-12-17T09:39:14.440144+00:00"
+  },
+  {
+    "id": "wiki-79453345",
+    "title": "Yugoslav corn scandal",
+    "category": "Fraude financeira",
+    "country": null,
+    "year": null,
+    "summary": null,
+    "status": "pending_review",
+    "reviewed": false,
+    "photos": [],
+    "objects": [],
+    "testimonies": [],
+    "audio": [],
+    "videos": [],
+    "documents": [],
+    "timeline": [],
+    "people": [],
+    "connections": [],
+    "models3d": [],
+    "documentaries": [],
+    "trailers": [],
+    "streaming": [],
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/?curid=79453345",
+        "type": "research_reference"
+      }
+    ],
+    "collected_at": "2026-12-18T09:38:07.790149+00:00"
+  },
+  {
+    "id": "wiki-51551769",
+    "title": "Zombie Zero",
+    "category": "Crime cibernetico",
+    "country": null,
+    "year": null,
+    "summary": null,
+    "status": "pending_review",
+    "reviewed": false,
+    "photos": [],
+    "objects": [],
+    "testimonies": [],
+    "audio": [],
+    "videos": [],
+    "documents": [],
+    "timeline": [],
+    "people": [],
+    "connections": [],
+    "models3d": [],
+    "documentaries": [],
+    "trailers": [],
+    "streaming": [],
+    "sources": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/?curid=51551769",
+        "type": "research_reference"
+      }
+    ],
+    "collected_at": "2026-12-18T09:38:08.949521+00:00"
   }
 ]

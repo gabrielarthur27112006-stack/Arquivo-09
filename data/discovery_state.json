@@ -1,14 +1,5 @@
 {
-  "continuacoes": {
-    "Financial scandals": {
-      "cmcontinue": "page|5a5236464e402a54042e464c44044e2e2a44302a40011901dc18|79453345",
-      "continue": "-||"
-    },
-    "Cyberattacks": {
-      "cmcontinue": "page|5c46422c3a32045c324c46010f01dcc0dc07|51551769",
-      "continue": "-||"
-    }
-  },
+  "continuacoes": {},
   "concluidas": [
     "Unsolved murders",
     "Missing person cases",
@@ -19,6 +10,8 @@
     "Historical mysteries",
     "Wrongful convictions",
     "Aviation accidents and incidents",
-    "Political scandals"
+    "Political scandals",
+    "Financial scandals",
+    "Cyberattacks"
   ]
 }
