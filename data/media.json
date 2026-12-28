@@ -4593,5 +4593,22 @@
     "reviewed": false,
     "status": "pending",
     "collected_at": "2026-12-27T09:29:11.901523+00:00"
+  },
+  {
+    "id": "91142817:Elizabeth Short",
+    "topic": "Elizabeth Short",
+    "type": "image",
+    "title": "File:Elizabeth-short.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Elizabeth-short.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Elizabeth-short.png/960px-Elizabeth-short.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Elizabeth-short.png",
+    "author": "FBI",
+    "license": "Public domain",
+    "license_url": "",
+    "description": "Elizabeth Short mug shots and fingerprint",
+    "date": "",
+    "reviewed": false,
+    "status": "pending",
+    "collected_at": "2026-12-28T09:51:03.857855+00:00"
   }
 ]
